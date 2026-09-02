@@ -1,5 +1,5 @@
 context:
-  version: "0.0.2"
+  version: "0.1.0"
 
 package:
   name: jupyter-ai-litellm
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/j/jupyter-ai-litellm/jupyter_ai_litellm-${{ version }}.tar.gz
-  sha256: 99a4ecb46026a6ee0bcea34b969d1703823224cb0c1a8b1f64891cf3208233f8
+  sha256: 7a7ef61b439ccdfc179923dd4f8cc8437549ad6ee329214d9cb64f1a252a6226
 
 build:
   noarch: python
